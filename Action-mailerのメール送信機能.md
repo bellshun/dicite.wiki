@@ -33,7 +33,7 @@ end
 app/mailers/notification_mailer.rb
 ```
 class NotificationMailer < ApplicationMailer
-  default from: "abe.ayumu.infratop@gmail.com"
+  default from: "送信元のアドレス"
 
   def send_confirm_to_user(contact)
     @contact = contact
