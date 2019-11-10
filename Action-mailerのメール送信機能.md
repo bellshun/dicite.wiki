@@ -64,3 +64,7 @@ if @user.save
   NotificationMailer.send_confirm_to_user(@user).deliver　
 ```
 ※ この処理が終わるまで、以降の処理がされないので、Active_jobを行いたいときは、deliver => deliver_laterに変更する
+```
+if @user.save
+  NotificationMailer.send_confirm_to_user(@user).deliver_later
+```
