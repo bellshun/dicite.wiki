@@ -1,4 +1,4 @@
-## 使うメールの設定をする(Gmailをつかった)
+## 使うメールの設定をする
 config/initializers/mail.rb
 - production: 本番環境
 - development: 開発環境
@@ -68,3 +68,5 @@ if @user.save
 if @user.save
   NotificationMailer.send_confirm_to_user(@user).deliver_later
 ```
+
+※ Gmailアドレス以外からはSMTP通信ができないようになっている
